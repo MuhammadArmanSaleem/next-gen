@@ -1,13 +1,13 @@
 # Technical Stack
 
 ## Status
-Proposed foundation only. Final choices require product and architecture review.
+Homepage stack implemented below. Broader backend choices remain pending.
 
 ## Application
-- Framework: Next.js — confirm version and router.
+- Framework: Next.js 16 App Router (exact resolved version in package-lock.json).
 - Language: TypeScript.
-- Styling: confirm.
-- Component system: confirm.
+- Styling: plain CSS with responsive breakpoints and reduced motion.
+- Component system: React components and Lucide icons.
 - Forms and validation: confirm.
 
 ## Backend
@@ -28,7 +28,7 @@ Proposed foundation only. Final choices require product and architecture review.
 
 ## Delivery
 - Hosting: confirm.
-- CI/CD: confirm.
+- CI/CD: GitHub Actions production build and TypeScript checks; deployment pending.
 - Monitoring: confirm.
 - Testing tools: confirm.
 
