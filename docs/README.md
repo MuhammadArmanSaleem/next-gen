@@ -4,6 +4,8 @@ This directory contains the planning and delivery foundation for Next Gen.
 
 The documents are intentionally scaffolded. Product decisions, requirements, data models, and implementation details will be added after discovery and approval.
 
+Implementation rules live in the repository root `AGENTS.md`. Homepage implementation follows the token/content/type/schema boundaries described there; update the relevant document whenever those boundaries change.
+
 ## Document order
 
 1. PRD

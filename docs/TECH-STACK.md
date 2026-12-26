@@ -8,7 +8,8 @@ Homepage stack implemented below. Broader backend choices remain pending.
 - Language: TypeScript.
 - Styling: plain CSS with responsive breakpoints and reduced motion.
 - Component system: React components and Lucide icons.
-- Forms and validation: confirm.
+- Forms and validation: Formik + Yup. The contact schema is prepared in `src/schemas/contact.ts`; submission remains intentionally deferred until a real contact endpoint is approved.
+- Frontend architecture: token layer (`src/design-tokens`), centralized content (`src/content`), shared types (`src/types`), schemas (`src/schemas`), and reusable components (`src/components`).
 
 ## Backend
 - API strategy: confirm.
@@ -33,4 +34,4 @@ Homepage stack implemented below. Broader backend choices remain pending.
 - Testing tools: confirm.
 
 ## Existing repository references
-- Review and preserve the existing Vektor/ByteCorp design system before implementation.
+- Historical Stitch exports and ByteCorp references are preserved as research only; Next Gen's production identity and content are authoritative.

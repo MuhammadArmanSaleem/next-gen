@@ -6,7 +6,11 @@ Next Gen is the confirmed brand and is a tech consultancy. The original Stitch e
 
 ## Architecture and stack
 
-Next.js App Router, React, TypeScript, plain CSS, and Lucide icons. `src/app/layout.tsx` owns metadata and global styling; `page.tsx` owns the interactive homepage. No database, credentials, or API are required. The page is statically prerenderable, with client-side navigation and discipline state.
+Next.js App Router, React, TypeScript, plain CSS, Lucide icons, Formik, and Yup. Design tokens are centralized in `src/design-tokens` and `src/app/tokens.css`; copy is in `src/content`; shared interfaces are in `src/types`; validation is in `src/schemas`. `page.tsx` owns orchestration and local navigation/discipline state. No database, credentials, or API are required. The page is statically prerenderable.
+
+## Engineering rules applied
+
+`AGENTS.md` is the source of truth for implementation conventions. This increment applies token-first styling, centralized strings and types, accessible interaction states, reduced motion, responsive layouts, and explicit concept labeling. Formik/Yup are installed and the contact schema is ready, but no fake submission flow was added before a real endpoint exists.
 
 ## Navigation and accessibility
 
