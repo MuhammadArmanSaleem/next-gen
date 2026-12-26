@@ -31,7 +31,7 @@ Browser visual/interaction checks are pending because Chromium is unavailable an
 
 ## Current increment
 
-The site now has a route-based structure for the homepage, four disciplines, About, and Contact. Shared navigation, service page presentation, typed content, responsive route styling, and the Formik/Yup contact validation flow are implemented.
+The site now has a route-based structure for the homepage, four disciplines, About, and Contact. Shared navigation, service page presentation, typed content, responsive route styling, and the Formik/Yup contact validation flow are implemented. Contact now exposes validation, submit loading, and accessible success feedback while the real endpoint is pending.
 
 ## Deferred launch dependencies
 

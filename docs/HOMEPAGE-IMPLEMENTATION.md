@@ -41,4 +41,4 @@ No inherited sample revenue, certifications, client logos, or fabricated testimo
 
 ## Remaining app work
 
-Dedicated discipline, work, and contact routes; verified project content; contact backend and booking integration. Existing planning documents remain discovery scaffolds; this document records implemented behavior without inventing a broader product scope.
+Verified project content; contact backend and booking integration; browser-level visual review. Existing planning documents remain discovery scaffolds; this document records implemented behavior without inventing a broader product scope.
