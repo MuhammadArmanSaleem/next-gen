@@ -2,8 +2,10 @@ import { Code2, PenTool, ShieldCheck, Sparkles } from 'lucide-react';
 import type { NavItem, Practice, ProcessStep } from '@/types/content';
 
 export const homepageNav = [
-  { id: 'home', label: 'Home', href: '/' }, { id: 'disciplines', label: 'Services', href: '/engineering' },
-  { id: 'work', label: 'Explorations', href: '/#work' }, { id: 'contact', label: "Let's talk", href: '/contact' },
+  { id: 'home', label: 'Home', href: '/' }, { id: 'engineering', label: 'Engineering', href: '/engineering' },
+  { id: 'ai', label: 'AI', href: '/ai' }, { id: 'security', label: 'Security', href: '/security' },
+  { id: 'studio', label: 'Studio', href: '/studio' }, { id: 'about', label: 'About', href: '/about' },
+  { id: 'contact', label: "Let's talk", href: '/contact' },
 ] satisfies NavItem[];
 
 export const practices = [
