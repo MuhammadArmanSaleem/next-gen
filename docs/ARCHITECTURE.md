@@ -50,3 +50,5 @@ The site uses a shared shell with a homepage overview and dedicated capability r
 - `/contact` — validated enquiry form prepared for a real submission endpoint.
 
 Shared navigation lives in `src/components/site-header.tsx`; service page presentation lives in `src/components/service-page.tsx`; content remains in `src/content`.
+
+The navigation uses the current pathname for its active pill and `aria-current`. App-level loading and not-found states are defined in `src/app/loading.tsx` and `src/app/not-found.tsx`.
