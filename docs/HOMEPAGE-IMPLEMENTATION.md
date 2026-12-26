@@ -2,7 +2,7 @@
 
 ## Scope and product direction
 
-Vektor Labs is the brand already present in the supplied Stitch exports. This increment implements only its homepage. The ByteCorp references inform scale, visual storytelling, and progressive disclosure; artwork and compositions are original.
+Next Gen is the confirmed brand and is a tech consultancy. The original Stitch exports used a provisional Vektor Labs name; those files remain historical references. This increment implements only its homepage. The ByteCorp references inform scale, visual storytelling, and progressive disclosure; artwork and compositions are original.
 
 ## Architecture and stack
 

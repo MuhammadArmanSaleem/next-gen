@@ -1,6 +1,6 @@
-# Vektor Labs
+# Next Gen
 
-Next.js homepage for the Vektor Labs direction in the existing Stitch references.
+Next.js homepage for Next Gen, a tech consultancy providing technology strategy, engineering, applied AI, security, and design.
 
 ## Run
 
