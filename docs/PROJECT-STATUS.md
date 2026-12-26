@@ -27,3 +27,14 @@ Homepage implementation, awaiting visual review.
 
 ## Blockers and questions
 Browser visual/interaction checks are pending because Chromium is unavailable and its download returned HTTP 403. Contact uses the project owner's GitHub profile until a business destination is supplied. See HOMEPAGE-IMPLEMENTATION.md.
+# Project status
+
+## Current increment
+
+The site now has a route-based structure for the homepage, four disciplines, About, and Contact. Shared navigation, service page presentation, typed content, responsive route styling, and the Formik/Yup contact validation flow are implemented.
+
+## Deferred launch dependencies
+
+- Add verified founding-member details and approved portraits.
+- Connect the contact form to an approved email or CRM endpoint.
+- Complete browser-level visual review on desktop and mobile.

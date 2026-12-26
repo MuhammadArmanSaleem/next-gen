@@ -1,0 +1,8 @@
+import Link from 'next/link';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import type { ServicePage as ServicePageData } from '@/types/content';
+import { SiteHeader } from '@/components/site-header';
+
+export function ServicePage({ service }: { service: ServicePageData }) {
+  return <><SiteHeader/><main className="detail-page" style={{ '--page-accent': service.accent } as React.CSSProperties}><section className="detail-hero"><span className="eyebrow"><i/> {service.eyebrow}</span><h1>{service.title}</h1><p>{service.intro}</p><Link className="button blue" href="/contact">Talk about your challenge <ArrowUpRight size={19}/></Link><div className="detail-orb" aria-hidden="true"/></section><section className="detail-section"><div className="section-top"><span className="eyebrow">WHAT CHANGES</span><span>OUTCOMES WE WORK TOWARD</span></div><div className="outcome-grid">{service.outcomes.map((item, i) => <article key={item}><span>0{i + 1}<ArrowRight size={18}/></span><h2>{item}</h2></article>)}</div></section><section className="detail-section capability-section"><div className="section-top"><span className="eyebrow">HOW WE HELP</span><span>CAPABILITIES</span></div><div className="capability-list">{service.capabilities.map(item => <div key={item}><span>{item}</span><ArrowUpRight size={19}/></div>)}</div></section></main><footer><Link className="brand" href="/"><span className="mark" aria-hidden="true">n<span>↗</span></span><span>NEXT GEN<span className="brand-subtitle">TECH CONSULTANCY</span></span></Link><span>INDEPENDENT MINDS. COLLECTIVE IMPACT.</span><Link href="/contact">START A CONVERSATION ↗</Link></footer></>;
+}

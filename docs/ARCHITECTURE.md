@@ -38,3 +38,15 @@
 
 ## 10. Open architectural decisions
 > To be completed.
+# Product architecture
+
+## Route map
+
+The site uses a shared shell with a homepage overview and dedicated capability routes:
+
+- `/` — positioning, selected explorations, process, and primary CTA.
+- `/engineering`, `/ai`, `/security`, `/studio` — service-specific pages rendered from typed content.
+- `/about` — company principles and founding-member placeholder.
+- `/contact` — validated enquiry form prepared for a real submission endpoint.
+
+Shared navigation lives in `src/components/site-header.tsx`; service page presentation lives in `src/components/service-page.tsx`; content remains in `src/content`.
