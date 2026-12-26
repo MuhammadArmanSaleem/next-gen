@@ -1,26 +1,22 @@
 import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
 
-const principles = [
-  { title: 'Start with the real problem.', text: 'We begin with how your business actually works, then identify the change that will matter most.' },
-  { title: 'Make the complex understandable.', text: 'Clear thinking should lead to clear products, decisions, and experiences.' },
-  { title: 'Build with care and ownership.', text: 'The systems we create should be useful to your team long after launch.' },
+const crafts = [
+ ['01','Strategy','Find the right problem and define the move worth making.'],
+ ['02','Engineering','Turn direction into products and systems that perform.'],
+ ['03','Applied AI','Make intelligence useful inside the work that matters.'],
+ ['04','Security','Build confidence into the architecture from the start.'],
+ ['05','Experience Design','Make complex products clear, useful, and human.'],
+ ['06','Delivery','Keep ideas connected to execution, learning, and ownership.'],
 ];
 
 export default function AboutPage() {
-  return <main className="about-page" style={{ minHeight: '100vh', padding: '9rem 8% 4rem', background: 'var(--paper)' }}>
-    <nav style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8rem' }}>
-      <Link href="/" className="brand"><span className="mark" aria-hidden="true">n<span>↗</span></span><span>NEXT GEN<span className="brand-subtitle">TECH CONSULTANCY</span></span></Link>
-      <Link href="/" className="text-link">Back home <span>↗</span></Link>
-    </nav>
-    <section style={{ maxWidth: 1000 }}>
-      <span className="eyebrow"><i/> ABOUT NEXT GEN</span>
-      <h1 style={{ fontFamily: 'Manrope, Arial, sans-serif', fontSize: 'clamp(3.5rem, 8vw, 8rem)', fontWeight: 500, letterSpacing: '-.075em', lineHeight: 1.02, margin: '2.5rem 0' }}>Independent thinking.<br/><em style={{ color: 'var(--blue)', fontFamily: 'Georgia, serif' }}>Connected execution.</em></h1>
-      <p style={{ maxWidth: 560, color: 'var(--muted)', fontSize: '1.1rem', lineHeight: 1.8 }}>Next Gen is a technology consultancy for ambitious businesses that want to make their next move with more clarity.</p>
-    </section>
-    <section style={{ marginTop: '9rem', borderTop: '1px solid var(--line)', paddingTop: '2rem' }}>
-      <span className="eyebrow">HOW WE THINK</span>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2rem', marginTop: '3rem' }}>{principles.map((item, index) => <article key={item.title} style={{ borderTop: '1px solid var(--line)', paddingTop: '1.25rem' }}><span style={{ color: 'var(--blue)', fontSize: '.75rem' }}>0{index + 1}</span><h2 style={{ fontSize: 'clamp(1.7rem, 3vw, 3rem)', fontWeight: 500, letterSpacing: '-.05em', marginTop: '3rem' }}>{item.title}</h2><p style={{ color: 'var(--muted)', lineHeight: 1.7 }}>{item.text}</p></article>)}</div>
-    </section>
-    <section style={{ marginTop: '8rem', padding: '4rem', background: 'var(--ink)', color: 'white', textAlign: 'center' }}><span className="eyebrow">FOUNDING MEMBERS</span><p style={{ color: '#bfc2c4', maxWidth: 380, margin: '1.5rem auto 0', lineHeight: 1.7 }}>Founding member profiles will be added here with approved names, roles, biographies, and portraits.</p></section>
-  </main>;
+ return <main style={{minHeight:'100vh',background:'var(--paper)',color:'var(--ink)'}}>
+  <nav style={{position:'absolute',top:28,left:'5%',right:'5%',zIndex:2,display:'flex',justifyContent:'space-between',alignItems:'center'}}><Link href="/" className="brand"><span className="mark" aria-hidden="true">n<span>↗</span></span><span>NEXT GEN<span className="brand-subtitle">TECH CONSULTANCY</span></span></Link><Link href="/" className="button light">Back home <ArrowUpRight size={16}/></Link></nav>
+  <section style={{minHeight:'86vh',padding:'17vh 8% 8rem',display:'flex',flexDirection:'column',justifyContent:'space-between',background:'linear-gradient(135deg,var(--paper) 45%,#e5e9ff)'}}><div style={{maxWidth:1080}}><span className="eyebrow"><i/> ABOUT NEXT GEN</span><h1 style={{fontFamily:'Manrope,Arial,sans-serif',fontSize:'clamp(4rem,9vw,10rem)',fontWeight:500,letterSpacing:'-.08em',lineHeight:.95,margin:'3rem 0'}}>Six crafts.<br/><em style={{color:'var(--blue)',fontFamily:'Georgia,serif'}}>One connected team.</em></h1><p style={{maxWidth:550,color:'var(--muted)',fontSize:'1.1rem',lineHeight:1.8}}>We bring the thinking, making, and care required to move ambitious businesses forward. Every project is built by specialists who know their craft and understand the whole picture.</p></div><div style={{display:'flex',justifyContent:'space-between',borderTop:'1px solid var(--line)',paddingTop:'1.5rem',fontSize:'.7rem',letterSpacing:1.2,color:'var(--muted)'}}><span>INDEPENDENT MINDS. COLLECTIVE IMPACT.</span><span>SCROLL TO MEET THE TEAM ↓</span></div></section>
+  <section style={{padding:'8rem 8%'}}><div className="section-top"><span className="eyebrow">01 / THE WHOLE PICTURE</span><span>SIX CRAFTS. ONE SHARED AMBITION.</span></div><div style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:'1.5rem',marginTop:'4rem'}}>{crafts.map(([number,title,text])=><article key={number} style={{minHeight:280,padding:'1.5rem',background:'#e9ebe7',borderRadius:5,display:'flex',flexDirection:'column'}}><span style={{color:'var(--blue)',fontSize:'.7rem'}}>{number}</span><h2 style={{fontSize:'2rem',fontWeight:500,letterSpacing:'-.05em',margin:'3.5rem 0 .75rem'}}>{title}</h2><p style={{color:'var(--muted)',lineHeight:1.7,fontSize:'.9rem',margin:0}}>{text}</p></article>)}</div></section>
+  <section style={{padding:'7rem 8%',background:'var(--ink)',color:'white'}}><span className="eyebrow">02 / HOW WE WORK</span><h2 style={{fontFamily:'Manrope,Arial,sans-serif',fontSize:'clamp(3rem,7vw,8rem)',fontWeight:500,letterSpacing:'-.08em',lineHeight:1,margin:'4rem 0'}}>The best work<br/>doesn’t happen<br/><em style={{color:'#9eafff',fontFamily:'Georgia,serif'}}>in silos.</em></h2><div style={{display:'flex',justifyContent:'space-between',gap:'2rem',alignItems:'end'}}><p style={{maxWidth:380,color:'#bfc2c4',lineHeight:1.8}}>We connect the dots between what your business needs, what your users love, and what technology makes possible.</p><Link href="/contact" className="button blue">Start a conversation <ArrowUpRight size={18}/></Link></div></section>
+  <section style={{padding:'8rem 8%'}}><div className="section-top"><span className="eyebrow">03 / THE PEOPLE</span><span>FOUNDING MEMBERS</span></div><div style={{marginTop:'3rem',padding:'4rem 2rem',border:'1px dashed #b8bcb6',textAlign:'center'}}><span style={{fontSize:'.7rem',letterSpacing:1.5}}>FOUNDING MEMBERS WILL BE ADDED HERE</span><p style={{maxWidth:420,margin:'1.5rem auto 0',color:'var(--muted)',lineHeight:1.7}}>This space is ready for approved names, roles, portraits, biographies, and social links.</p></div></section>
+  <footer style={{borderTop:'1px solid var(--line)'}}><Link href="/" className="brand"><span className="mark" aria-hidden="true">n<span>↗</span></span><span>NEXT GEN<span className="brand-subtitle">TECH CONSULTANCY</span></span></Link><span>ABOUT NEXT GEN</span><Link href="/contact">START A CONVERSATION ↗</Link></footer>
+ </main>;
 }
